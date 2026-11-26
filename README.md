@@ -1,5 +1,9 @@
 # Texts from Your Future Self
 
+[![make.fun](https://make.fun/badge/u-motasimfuad-texts-from-your-future-self-dd44595e.svg)](https://make.fun/c/u-motasimfuad-texts-from-your-future-self-dd44595e)
+[![rank](https://make.fun/badge/u-motasimfuad-texts-from-your-future-self-dd44595e/stfu-onad/u-motasimfuad-texts-from-your-future-self-dd44595e/rank.svg)](https://make.fun/c/u-motasimfuad-texts-from-your-future-self-dd44595e)
+[![reward](https://make.fun/badge/u-motasimfuad-texts-from-your-future-self-dd44595e/stfu-onad/u-motasimfuad-texts-from-your-future-self-dd44595e/reward.svg)](https://make.fun/c/u-motasimfuad-texts-from-your-future-self-dd44595e)
+
 A single text message the writer's future self sends back, for the
 make.fun bounty `u-motasimfuad-texts-from-your-future-self-dd44595e`.
 
