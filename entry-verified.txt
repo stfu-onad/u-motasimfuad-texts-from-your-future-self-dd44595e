@@ -1,0 +1,4 @@
+Future me here: stop saving the good mug for guests — in ten years you're still washing it for people you don't even like.
+sha256: b63cc56a8ad948af96cf4b50c1c18026e268cf04b4ad4d5a6e0269468fb35954
+chars: 124
+determinism: IDENTIK (2 runs)
